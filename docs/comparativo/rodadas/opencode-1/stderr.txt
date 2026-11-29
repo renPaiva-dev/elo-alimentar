@@ -1,0 +1,3 @@
+[0m
+> build · qwen2.5-coder:3b-16k
+[0m

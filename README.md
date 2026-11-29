@@ -79,23 +79,54 @@ Estas ideias **não** serão implementadas na versão 1, mesmo que pareçam fác
 | RF-01, RF-02, RF-03 | ✅ API + telas (Início, Cadastrar/Editar produto, Caixa, Validade) |
 | RF-04 (RF-CORE) | ✅ API + telas (Publicar doação, Minhas doações) — migração 005 |
 | RF-05 | ✅ API + tela (Mural da entidade com GPS ou bairro e WhatsApp) — migração 006 |
+| Métrica do pitch (RF-04, regra 6) | ✅ função `metricaDoPitch` em `shared/utils/metrica.js`, com testes; ainda não aparece em nenhuma tela |
 
 ## 6. Como rodar localmente
+
+**Pré-requisitos:** Node.js 20.6 ou mais novo, recomendado 22 (os comandos `smoke`, `api` e `token` usam `--env-file`), Git e, para usar as telas, um projeto Supabase gratuito com as migrações aplicadas. **Os testes não precisam de Supabase nem de internet.**
 
 ```bash
 git clone https://github.com/renPaiva-dev/elo-alimentar.git
 cd elo-alimentar
-cp .env.example .env.local   # preencha com as chaves do seu projeto Supabase
 npm install
-npm test        # 81 testes (Vitest), sem rede
+npm test        # 109 testes (Vitest), sem rede e sem chaves
+cp .env.example .env.local   # preencha com a URL e a chave anon/publishable do seu Supabase
 npm run dev     # telas + API em http://localhost:3000 (API em /api/v1)
 npm run api     # só a API Express em http://localhost:3000/api/v1
 npm run -s token -- email senha   # JWT para testar a API com curl
 ```
 
-Para aplicar as migrações, cadastrar contas e publicar no Vercel, siga [`docs/COLOCAR-NO-AR.md`](docs/COLOCAR-NO-AR.md). Pontos da implementação que aguardam aprovação da equipe: [`docs/DECISOES-MVP1.md`](docs/DECISOES-MVP1.md).
+- **Banco, contas e publicação no Vercel:** [`docs/COLOCAR-NO-AR.md`](docs/COLOCAR-NO-AR.md).
+- **Dados de demonstração fictícios e roteiro do fluxo principal:** [`docs/DEMONSTRACAO.md`](docs/DEMONSTRACAO.md).
+- **Decisões de implementação:** [`docs/DECISOES-MVP1.md`](docs/DECISOES-MVP1.md).
 
-## 7. Equipe
+**Versão da entrega:** a versão avaliada no trabalho final é a identificada pela tag do Git indicada na entrega (`git checkout <tag>`). A aplicação publicada é https://elo-alimentar.vercel.app.
+
+### Problemas comuns
+
+| Sintoma | Causa e solução |
+|---|---|
+| No Windows, todos os testes falham com "Vitest failed to find the runner" | A pasta foi aberta com a letra do disco em maiúscula (`C:/...`) por um terminal que mistura `c:` e `C:`. Abra o terminal direto na pasta do projeto (no VS Code: *Terminal > New Terminal*) e rode `npm test` de novo. |
+| Tela branca ou erro de configuração ao rodar `npm run dev` | Falta o `.env.local` com `VITE_SUPABASE_URL` e `VITE_SUPABASE_ANON_KEY`. |
+| "Conta sem estabelecimento ou entidade vinculada" | A conta existe no Supabase Auth, mas o perfil não foi cadastrado (ver `docs/COLOCAR-NO-AR.md`, passo 2). |
+
+## 7. Uso de IA e verificação
+
+- **Ferramentas, tarefas e decisões revisadas por pessoas:** [`docs/REGISTRO-IA.md`](docs/REGISTRO-IA.md).
+- **Experimento comparativo (Claude Code × OpenCode com modelo local):** [`docs/comparativo/RELATORIO.md`](docs/comparativo/RELATORIO.md).
+- **Regras para agentes de código:** [`AGENTS.md`](AGENTS.md).
+
+## 8. Limitações conhecidas
+
+- **Nenhum uso real até agora:** o sistema está publicado, mas ainda não foi usado por um estabelecimento ou entidade real; as contas existentes são de teste, com dados fictícios.
+- **Evidência pequena:** a dor veio da escuta de 2 mercadinhos; nenhuma entidade receptora foi ouvida.
+- **Caixa não fiscal:** controle interno de vendas, não substitui a nota fiscal.
+- **Cadastro manual:** as contas são criadas pela equipe; não há autocadastro.
+- **Métrica autodeclarada:** a retirada é marcada pelo comerciante, sem confirmação da entidade.
+- **Roteiros manuais de RF-04 e RF-05** no Supabase real ainda sem o "resultado obtido" preenchido.
+- Demais limitações declaradas: [`ESPECIFICACAO-MVP.md`](ESPECIFICACAO-MVP.md), seção 3.
+
+## 9. Equipe
 
 | Integrante | Papel principal |
 |---|---|
@@ -103,6 +134,6 @@ Para aplicar as migrações, cadastrar contas e publicar no Vercel, siga [`docs/
 | Alisson Gabriel do Nascimento | Front-end, interface e experiência do usuário |
 | Luiz Felipe de Lima | Documentação, especificação e artefatos |
 
-## 8. Licença
+## 10. Licença
 
 MIT.
