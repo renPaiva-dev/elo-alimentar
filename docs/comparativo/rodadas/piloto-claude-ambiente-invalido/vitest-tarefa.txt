@@ -1,0 +1,25 @@
+vitest.config.js (2:29) [UNRESOLVED_IMPORT] Could not resolve 'vitest/config' in vitest.config.js
+   ╭─[ vitest.config.js:2:30 ]
+   │
+ 2 │ import { defineConfig } from 'vitest/config';
+   │                              ───────┬───────  
+   │                                     ╰───────── Module not found, treating it as an external dependency
+───╯
+
+[31mfailed to load config from C:\Users\renat\Downloads\Documentos\repositorio_classroom\exp-rodadas\claude-1\vitest.config.js[39m
+
+⎯⎯⎯⎯⎯⎯⎯ Startup Error ⎯⎯⎯⎯⎯⎯⎯⎯
+Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'vitest' imported from C:\Users\renat\Downloads\Documentos\repositorio_classroom\exp-rodadas\claude-1\node_modules\.vite-temp\vitest.config.js.timestamp-1795960694721-8717809220af8.mjs
+    at Object.getPackageJSONURL (node:internal/modules/package_json_reader:266:9)
+    at packageResolve (node:internal/modules/esm/resolve:767:81)
+    at moduleResolve (node:internal/modules/esm/resolve:853:18)
+    at defaultResolve (node:internal/modules/esm/resolve:983:11)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:717:20)
+    at ModuleLoader.resolve (node:internal/modules/esm/loader:694:38)
+    at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:308:38)
+    at ModuleJob._link (node:internal/modules/esm/module_job:183:49) {
+  code: 'ERR_MODULE_NOT_FOUND'
+}
+
+
+

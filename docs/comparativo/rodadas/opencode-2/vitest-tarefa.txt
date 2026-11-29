@@ -1,0 +1,25 @@
+
+ RUN  v5.0.3 C:/Users/renat/Downloads/Documentos/repositorio_classroom/exp-rodadas/opencode-2
+
+ ❯ shared/test/metrica.test.js (0 test)
+
+⎯⎯⎯⎯⎯⎯ Failed Suites 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  shared/test/metrica.test.js [ shared/test/metrica.test.js ]
+Error: Cannot find module '../utils/metrica.js' imported from C:/Users/renat/Downloads/Documentos/repositorio_classroom/exp-rodadas/opencode-2/shared/test/metrica.test.js
+ ❯ shared/test/metrica.test.js:5:1
+      3| // Contrato da tarefa do relatório comparativo (docs/comparativo/). Es…
+      4| import { describe, it, expect } from 'vitest';
+      5| import { metricaDoPitch } from '../utils/metrica.js';
+       | ^
+      6|
+      7| const INICIO = '2026-10-01T10:00:00-03:00';
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  no tests
+   Start at  11:02:02
+   Duration  156ms (transform 53%, setup 35%, worker 12%, environment 1%)
+

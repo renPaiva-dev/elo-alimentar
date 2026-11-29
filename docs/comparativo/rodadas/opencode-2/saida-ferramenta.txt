@@ -1,0 +1,11 @@
+```json
+{
+  "name": "edit",
+  "arguments": {
+    "filePath": "src/shared/utils/metrica.js",
+    "oldString": "function metricaDoPitch(doacoes, inicioDeUso)",
+    "newString": "function metricaDoPitch(doacoes, inicioDeUso) {\n  let metrica = 0;\n  for (let i = 0; i < doacoes.length; i++) {\n    if (doacoes[i].status === 'retirado' && doacoes[i].data > inicioDeUso) {\n      metrica++;\n    }\n  }\n  return metrica;\n}",
+    "replaceAll": false
+  }
+}
+```

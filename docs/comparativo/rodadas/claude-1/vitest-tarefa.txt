@@ -1,0 +1,9 @@
+
+ RUN  v5.0.3 C:/Users/renat/Downloads/Documentos/repositorio_classroom/exp-rodadas/claude-1
+
+
+ Test Files  1 passed (1)
+      Tests  9 passed (9)
+   Start at  11:03:29
+   Duration  177ms (transform 55%, setup 20%, import 9%, tests 8%, worker 7%)
+

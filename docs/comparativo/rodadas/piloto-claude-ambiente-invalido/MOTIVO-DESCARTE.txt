@@ -1,0 +1,1 @@
+Rodada piloto descartada: o script não criou a junção node_modules no worktree (mklink falhou: 'Opção inválida'), então a medição pós-rodada não rodou e o agente trabalhou sem as dependências do projeto. Mantida como registro (29/11/2026).
