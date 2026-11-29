@@ -4,7 +4,7 @@
 set -u
 COND="$1"; N="$2"
 REPO="$(git rev-parse --show-toplevel)"
-BASE="$(git -C "$REPO" rev-parse exp/comparativo-ia)"
+BASE="1d32833ae3009b1d6323ac5c339cb8cbbc6bcf2b"  # commit base do experimento (29/11/2026); fixo para a rodada ser reproduzível
 WT="$REPO/../exp-rodadas/$COND-$N"
 OUT="$REPO/docs/comparativo/rodadas/$COND-$N"
 PROMPT="$(cat "$REPO/docs/comparativo/PROMPT.md")"
