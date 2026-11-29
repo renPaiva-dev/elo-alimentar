@@ -1,6 +1,6 @@
 # Decisões de implementação do MVP 1 — para aprovação da equipe
 
-A `ESPECIFICACAO-MVP.md` **não foi alterada** (AGENTS.md, Regra 1). Abaixo estão os pontos que a spec não define ou deixa ambíguos e como foram implementados. Cada um precisa de ✅ ou de ajuste de um integrante antes do merge.
+A `ESPECIFICACAO-MVP.md` **não foi alterada** (AGENTS.md, Regra 1). Abaixo estão os pontos que a spec não define ou deixa ambíguos e como foram implementados. Cada um precisava de ✅ ou de ajuste de um integrante: todos foram aprovados como estão (ver [Aprovação](#aprovação)).
 
 | # | Ponto | Como ficou | Onde |
 |---|---|---|---|
@@ -13,8 +13,17 @@ A `ESPECIFICACAO-MVP.md` **não foi alterada** (AGENTS.md, Regra 1). Abaixo est�
 | 7 | Produto com doação registrada | Não pode ser excluído (409), para não perder o histórico da métrica. | FK em `doacoes` |
 | 8 | Dados antigos da Aula 10 | Ficam sem dono e somem das telas após a `004` (ver `COLOCAR-NO-AR.md`). | `004` |
 | 9 | Front-end e API no mesmo deploy | O Nuxt serve a API Express em `/api/v1` (ponte em `server/routes/api/v1/[...].js`). `npm run api` continua funcionando sozinho. | `nuxt.config.js` |
-| 11 | Endereço e edição da loja (spec v1.2, **aprovado** em 18/10/2026) | Tela "Meu estabelecimento" (nome, bairro, endereço, WhatsApp e localização pelo GPS da loja), local de retirada opcional por doação e "Buscar em" + "Ver no mapa" no mural. Autocadastro continua fora. | `007`, `estabelecimento.vue` |
 | 10 | Quem vê os contatos | O estabelecimento vê **quantos** contatos cada doação recebeu, não o nome da entidade. | `006`, "Minhas doações" |
+| 11 | Endereço e edição da loja (spec v1.2, **aprovado** em 18/10/2026) | Tela "Meu estabelecimento" (nome, bairro, endereço, WhatsApp e localização pelo GPS da loja), local de retirada opcional por doação e "Buscar em" + "Ver no mapa" no mural. Autocadastro continua fora. | `007`, `estabelecimento.vue` |
+
+## Aprovação
+
+| Itens | Decisão | Quem | Data |
+|---|---|---|---|
+| 1 a 10 | ✅ Aprovados como estão. No item 3, fica valendo o **bloqueio** de marcar como retirado depois do prazo; a alternativa de 24 h não foi adotada. | Renato de Paiva Belarmino (líder) | 29/11/2026 |
+| 11 | ✅ Aprovado junto com a spec v1.2 | Renato de Paiva Belarmino (líder) | 18/10/2026 |
+
+Nenhum item mudou o código: a aprovação confirma o comportamento já implementado e testado.
 
 ## Como foi verificado
 

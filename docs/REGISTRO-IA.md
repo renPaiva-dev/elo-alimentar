@@ -53,6 +53,5 @@ Fora do código: os artefatos A06 e A07 de Extensão Curricular I foram redigido
 | Aceitar os pull requests #1, #3, #5, #6 e #7 | Renato | 06/10 e 18/10/2026 | histórico do GitHub |
 | Comparar Claude Code com OpenCode + modelo local (em vez de duas condições do mesmo agente) | Renato | 29/11/2026 | `comparativo/PROTOCOLO.md` |
 | Descartar a rodada piloto do experimento por erro de ambiente | equipe, com registro do motivo | 29/11/2026 | `comparativo/rodadas/piloto-claude-ambiente-invalido/` |
+| Aprovar os itens 1 a 10 de [`DECISOES-MVP1.md`](DECISOES-MVP1.md) (mensagens que a spec não trazia, texto do WhatsApp, bloqueio da retirada após o prazo, lista de bairros etc.) como foram implementados | Renato (líder) | 29/11/2026 | `DECISOES-MVP1.md`, seção Aprovação |
 | Adotar na `main` a implementação da rodada 1 do Claude para a métrica do pitch | a confirmar na revisão do pull request | — | `shared/utils/metrica.js` |
-
-**Pendente:** os itens 1 a 10 de [`DECISOES-MVP1.md`](DECISOES-MVP1.md) (mensagens que a spec não trazia, texto do WhatsApp, retirada após o prazo, lista de bairros etc.) ainda precisam do ✅ formal da equipe.
