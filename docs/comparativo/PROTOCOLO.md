@@ -40,6 +40,10 @@ Implementar a métrica do pitch (ESPECIFICACAO-MVP.md, RF-04, regra 6), que já 
 6. Intervenções humanas (0 por protocolo).
 7. Custo, quando a ferramenta informar.
 
+## Como reproduzir
+
+Na raiz do repositório: `bash docs/comparativo/rodada.sh claude 1` (ou `opencode 1`). Requer Claude Code e OpenCode instalados, Ollama com `qwen2.5-coder:3b-16k` (modelo `qwen2.5-coder:3b` com `num_ctx 16384`) e o provedor `ollama` configurado no OpenCode apontando para `http://127.0.0.1:11434/v1`. O script cria o worktree limpo, roda a ferramenta e grava a medição em `rodadas/<condição>-<n>/`.
+
 ## Registro
 
 As saídas brutas de cada rodada ficam em `docs/comparativo/rodadas/`, sem edição. Rodadas que falharem também são guardadas.
